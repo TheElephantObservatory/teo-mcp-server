@@ -1,0 +1,38 @@
+{
+  "name": "@teo-observatory/mcp-server",
+  "version": "0.1.0",
+  "description": "TEO Telescope Protocol — MCP server exposing the TEO knowledge graph for AI tools",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "teo-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "knowledge-graph",
+    "metamodernism",
+    "sensemaking",
+    "teo"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@supabase/supabase-js": "^2.104.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
